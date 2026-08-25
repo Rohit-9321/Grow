@@ -10,20 +10,7 @@ export default function About() {
         {/* Image Stack Wrapper */}
         <div className="relative">
           {/* Large Arch Image */}
-          <motion.div
-            initial={{ opacity: 0, y: 50, scale: 0.98 }}
-            whileInView={{ opacity: 1, y: 0, scale: 1 }}
-            transition={{ duration: 0.9, ease: "easeOut" }}
-            viewport={{ once: true, margin: "-100px" }}
-            className="relative w-[65vw] h-[85vw] md:w-[28vw] md:h-[38vw] lg:w-[450px] lg:h-[600px] rounded-t-full overflow-hidden"
-          >
-            <Image
-              src="/image/Dr. Maya Reynolds.png"
-              alt="Lilac flowers"
-              fill
-              className="object-cover"
-            />
-          </motion.div>
+         
 
           {/* Small Circular Image - Anchored to Arch */}
           <motion.div
